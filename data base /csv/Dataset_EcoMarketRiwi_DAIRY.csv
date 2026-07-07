@@ -1,0 +1,5 @@
+ClientName,City,Product,Category,DistributionCenter,OrderID,OrderDate,Quantity,UnitPrice,Stock
+MiniShop,Cali,Whole Milk,Dairy,South Hub,1005,2026-05-04,12,"3,8",60
+Mini Shop,CALI,Milk 1L,Dairy,Hub South,1006,2026-05-05,8,"3,8",52
+RetailCo,Pereira,Eggs x12,Dairy,Coffee DC,1013,2026-05-12,14,"4,2",90
+Retail Co,Pereria,Dozen Eggs,Dairy,Coffee Center,1014,2026-05-13,9,"4,2",81

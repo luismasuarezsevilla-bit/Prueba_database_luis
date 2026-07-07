@@ -1,0 +1,5 @@
+ClientName,City,Product,Category,DistributionCenter,OrderID,OrderDate,Quantity,UnitPrice,Stock
+SuperMax,Bogotá,Apple Gala,Fruits,Center North,1001,2026-05-01,10,"2,5",100
+super max,Bogota,Gala Apple,Fruit,North Center,1002,2026-05-02,5,"2,5",95
+FreshMart,Medellín,Banana,Fruits,Center West,1003,2026-05-02,20,"1,2",180
+Fresh Mart,Medellín,Bananas,Fruit,West Center,1004,2026-05-03,15,"1,2",165

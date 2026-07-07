@@ -1,0 +1,5 @@
+ClientName,City,Product,Category,DistributionCenter,OrderID,OrderDate,Quantity,UnitPrice,Stock
+FoodPlus,Manizales,Tomato,Vegetables,Coffee DC,1015,2026-05-14,22,"1,8",120
+Food Plus,Manizalez,Tomatoes,Vegetables,Coffee Center,1016,2026-05-15,16,"1,8",104
+GreenBuy,Bogotá,Lettuce,Vegetables,Center North,1017,2026-05-16,11,"1,1",50
+Green Buy,Bogota,Iceberg Lettuce,Vegetables,North Center,1018,2026-05-17,7,"1,1",43
